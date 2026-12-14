@@ -1,0 +1,36 @@
+:root{--ink:#1d1a17;--paper:#f6f1e7;--muted:#6f665b;--line:#e2d8c6;--red:#b8322a;--blue:#24407a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Pretendard","Noto Sans KR",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.7}
+a{color:var(--blue)}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line);background:#fbf8f2}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;color:var(--ink);letter-spacing:.02em}
+.seal{width:30px;height:30px;border-radius:4px;background:var(--red);color:#fff;display:grid;place-items:center;font-size:15px;font-weight:700}
+nav a{margin-left:20px;text-decoration:none;color:var(--muted);font-size:15px}
+nav a:hover{color:var(--ink)}
+.hero{padding:72px 0 56px}
+.hero h1{font-size:40px;line-height:1.25;margin:0 0 14px;font-family:"Noto Serif KR",Georgia,serif}
+.hero p{font-size:18px;color:var(--muted);max-width:620px;margin:0}
+section{padding:40px 0;border-top:1px solid var(--line)}
+h2{font-size:24px;margin:0 0 6px;font-family:"Noto Serif KR",Georgia,serif}
+.sub{color:var(--muted);margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}
+.face{text-align:center;font-size:14px;color:var(--muted)}
+.face img{width:100%;aspect-ratio:1;border-radius:50%;display:block;margin-bottom:8px;box-shadow:0 4px 14px rgba(0,0,0,.15)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:#fffdf8;border:1px solid var(--line);border-radius:10px;padding:20px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:99px;background:#efe6d4;color:var(--muted);margin-bottom:8px}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 20px;margin:0}
+dt{color:var(--muted)}dd{margin:0}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:13px}
+footer p{margin:2px 0}
+.doc h1{font-size:30px;margin:48px 0 4px;font-family:"Noto Serif KR",Georgia,serif}
+.doc h2{font-size:20px;margin:32px 0 8px}
+.doc h3{font-size:17px;margin:20px 0 6px}
+.doc section{border:0;padding:8px 0}
+.lang{display:inline-flex;gap:8px;margin:12px 0 0}
+.lang a{font-size:14px}
+@media(max-width:600px){.hero h1{font-size:30px}nav a{margin-left:12px;font-size:14px}}
